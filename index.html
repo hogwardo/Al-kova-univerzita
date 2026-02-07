@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alik.cz – Internet pro deti</title>
+  <meta name="description" content="Hravý portál pro deti. Hry, klubovna, souteze, vtipy, poradna.">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="responzivni.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="brand">
+        
+        <div class="brand-text">
+          <h1>Alíkova Univerzita</h1>
+          <p>Vzdělávací odvětví webu Alík.cz</p>
+        </div>
+      </div>
+
+      <form class="search" action="#">
+        <label for="q">Najít přednášku</label>
+        <div class="search-row">
+          <input id="q" name="q" type="text" placeholder="např. komiksový výtvarník">
+          <button type="submit" aria-label="Hledat">Hledat</button>
+        </div>
+        <div class="search-tags">
+          <span>katalog kurzů</span>
+          <span>rozvrh</span>
+          <span>knihovna</span>
+        </div>
+      </form>
+
+      <div class="user-panel">
+        <div class="user-top">
+          <div class="avatar" aria-hidden="false"></div>
+          <div>
+            <strong>Unalík</strong>
+            <small>student</small>
+          </div>
+        </div>
+        
+        <div class="user-actions">
+          <button class="btn-secondary">Studijní plán</button>
+          <button class="btn-primary" onclick="window.location.href='https://www.alik.cz/';">Na Alíka</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="signs">
+      <a class="sign s-red" href="rektorat.html">Rektorát</a>
+      <a class="sign s-blue" href="fakulty.html">Fakulty</a>
+      <a class="sign s-green" href="kurzy.html">Kurzy</a>
+      <a class="sign s-cyan" href="rozvrh.html">Rozvrh</a>
+      <a class="sign s-yellow" href="studium.html">Studium</a>
+      <a class="sign s-purple" href="vypisky.html">Výpisky z hodin</a>
+      <a class="sign s-orange" href="doucovani.html">Doučování</a>
+    </nav>
+
+    <main class="layout">
+      <section class="main-col">
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Úvodní přednáška: Jak studovat s radostí</h2>
+            <p>Jak se doma učit s trochou zábavy?</p>
+            <p class="muted">Start semestru: 12. února.</p>
+            <a class="link" href="#">Přejít na přednášku</a>
+          </div>
+          <div class="feature-media" aria-hidden="true">
+            <div class="poster"></div>
+          </div>
+        </article>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="thumb t1"></div>
+            <div>
+              <h3>Fakulta Sportu</h3>
+              <p>Strategie týmových her, Spolupráce při strategických sportovních hrách, zkoumání netradičních pohybových her.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb t2"></div>
+            <div>
+              <h3>Fakulta Umění</h3>
+              <p>Jak kreslit obličej? Jaké jsou umělecké směry a jejich znaky?</p>
+            </div>
+          </article>
+        </div>
+
+        <section class="catalog">
+          <h3>Katalog kurzů</h3>
+          <div class="catalog-list">
+            <div class="catalog-item">
+              <strong>Fotbalová taktika II.</strong>
+              <span>Učebna 12 • Po 15:00</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Animované psaní</strong>
+              <span>Ateliér • Út 16:30</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Tajná historie Alíkova světa</strong>
+              <span>Auditorium • St 14:00</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Logika v pohybu</strong>
+              <span>Hřiště • Čt 15:30</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Škola herních hrdinů</strong>
+              <span>Aréna • Pá 16:00</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panels">
+          <article class="panel">
+            <h3>Fakulty a obory</h3>
+            <div class="pill-grid">
+              <span>Dobrodružství</span>
+              <span>Vtipologie</span>
+              <span>Řemesla</span>
+              <span>Digitální tvorba</span>
+              <span>Ekologie</span>
+              <span>Přírodní vědy</span>
+            </div>
+            <p class="muted">Každá fakulta má své učitele, odměny a extra mise.</p>
+          </article>
+          <article class="panel">
+            <h3>Oznámení rektorátu</h3>
+            <ul class="note-list">
+              <li>Nový semestr startuje v pondělí.</li>
+              <li>Prodloužili jsme přihlášky na laboratorní kroužky.</li>
+              <li>V klubovně běží diskuze o školních projektech.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="stats">
+          <div class="stat">
+            <strong>128</strong>
+            <span>otevřených kurzů</span>
+          </div>
+          <div class="stat">
+            <strong>36</strong>
+            <span>aktivních mentorů</span>
+          </div>
+          <div class="stat">
+            <strong>4</strong>
+            <span>výzkumné laby</span>
+          </div>
+          <div class="stat">
+            <strong>1 420</strong>
+            <span>studentů v kampusu</span>
+          </div>
+        </section>
+      </section>
+
+      <aside class="side-col">
+        
+
+        
+
+        <button class="hippo">Zapsat se na kurz</button>
+
+        
+
+        <section class="activity">
+          <div class="activity-head">
+            <span>Poslední aktivita</span>
+            <span>Čas</span>
+          </div>
+          <div class="activity-row">
+            <span>Seminář: Fotbalová taktika</span>
+            <span>za 5 min.!</span>
+          </div>
+          <div class="activity-row">
+            <span>Seminář: Hudba středověku</span>
+            <span>15:55</span>
+          </div>
+        </section>
+
+        
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <a href="#">Kampus</a>
+      <a href="#">Pro rodiče</a>
+      <a href="#">Studijní řád</a>
+    </footer>
+  </div>
+
+
+  <script src="app.js" defer></script>
+</body>
+</html>

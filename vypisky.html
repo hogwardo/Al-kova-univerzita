@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Výpisky z hodin – Alíkova univerzita</title>
+  <meta name="description" content="Výpisky, poznámky a shrnutí hodin.">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="responzivni.css">
+</head>
+<body>
+  <div class="page" data-role="student" data-auth="signed-in">
+    <header class="hero">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>Alíkova Univerzita</h1>
+          <p>Vzdělávací odvětví webu Alík.cz</p>
+        </div>
+      </div>
+
+      <form class="search" action="#">
+        <label for="q">Najít výpisky</label>
+        <div class="search-row">
+          <input id="q" name="q" type="text" placeholder="např. historie, fyzika">
+          <button type="submit" aria-label="Hledat">Hledat</button>
+        </div>
+        <div class="search-tags">
+          <span>shrnutí</span>
+          <span>poznámky</span>
+          <span>prezentace</span>
+        </div>
+      </form>
+
+      <div class="user-panel">
+        <div class="user-top">
+          <div class="avatar" aria-hidden="false"></div>
+          <div>
+            <strong>Unalík</strong>
+            <small>student</small>
+          </div>
+        </div>
+
+        <div class="user-actions">
+          <button class="btn-secondary">Studijní plán</button>
+          <button class="btn-primary" onclick="window.location.href='https://www.alik.cz/';">Na Alíka</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="signs">
+      <a class="sign s-red" href="rektorat.html">Rektorát</a>
+      <a class="sign s-blue" href="fakulty.html">Fakulty</a>
+      <a class="sign s-green" href="kurzy.html">Kurzy</a>
+      <a class="sign s-cyan" href="rozvrh.html">Rozvrh</a>
+      <a class="sign s-yellow" href="studium.html">Studium</a>
+      <a class="sign s-purple" href="vypisky.html">Výpisky z hodin</a>
+      <a class="sign s-orange" href="doucovani.html">Doučování</a>
+    </nav>
+
+    <main class="layout">
+      <section class="main-col">
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Výpisky, které dávají smysl</h2>
+            <p>Stručné, přehledné a barevné shrnutí hodin.</p>
+            <p class="muted">Dnes přidáno 6 nových výpisků.</p>
+            <a class="link" href="#">Zobrazit všechny</a>
+          </div>
+          <div class="feature-media" aria-hidden="true">
+            <div class="poster"></div>
+          </div>
+        </article>
+
+        <section class="catalog">
+          <h3>Nejnovější výpisky</h3>
+          <div class="catalog-list">
+            <div class="catalog-item">
+              <strong>Historie středověku</strong>
+              <span>St 14:00</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Animované psaní</strong>
+              <span>Út 16:30</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Logika v pohybu</strong>
+              <span>Čt 15:30</span>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="side-col">
+        <section class="birthdays">
+          <h4>Tipy na výpisky</h4>
+          <ul>
+            <li>Piš si klíčová slova</li>
+            <li>Používej barvy</li>
+            <li>Doplň si obrázky</li>
+          </ul>
+        </section>
+        <button class="hippo">Nahrát výpisky</button>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <a href="#">Kampus</a>
+      <a href="#">Pro rodiče</a>
+      <a href="#">Studijní řád</a>
+      <a href="#">Partneři</a>
+          <a href="dozorovani.html">Dozorov?n?</a>
+</footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

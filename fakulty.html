@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fakulty – Alíkova univerzita</title>
+  <meta name="description" content="Přehled fakult, oborů a doporučených kurzů.">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="responzivni.css">
+</head>
+<body>
+  <div class="page" data-role="student" data-auth="signed-in">
+    <header class="hero">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>Alíkova Univerzita</h1>
+          <p>Vzdělávací odvětví webu Alík.cz</p>
+        </div>
+      </div>
+
+      <form class="search" action="#">
+        <label for="q">Najít fakultu nebo obor</label>
+        <div class="search-row">
+          <input id="q" name="q" type="text" placeholder="např. umění, vědy, sport">
+          <button type="submit" aria-label="Hledat">Hledat</button>
+        </div>
+        <div class="search-tags">
+          <span>fakulty</span>
+          <span>obory</span>
+          <span>kurzy</span>
+        </div>
+      </form>
+
+      <div class="user-panel">
+        <div class="user-top">
+          <div class="avatar" aria-hidden="false"></div>
+          <div>
+            <strong>Unalík</strong>
+            <small>student</small>
+          </div>
+        </div>
+
+        <div class="user-actions">
+          <button class="btn-secondary">Studijní plán</button>
+          <button class="btn-primary" onclick="window.location.href='https://www.alik.cz/';">Na Alíka</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="signs">
+      <a class="sign s-red" href="rektorat.html">Rektorát</a>
+      <a class="sign s-blue" href="fakulty.html">Fakulty</a>
+      <a class="sign s-green" href="kurzy.html">Kurzy</a>
+      <a class="sign s-cyan" href="rozvrh.html">Rozvrh</a>
+      <a class="sign s-yellow" href="studium.html">Studium</a>
+      <a class="sign s-purple" href="vypisky.html">Výpisky z hodin</a>
+      <a class="sign s-orange" href="doucovani.html">Doučování</a>
+    </nav>
+
+    <main class="layout">
+      <section class="main-col">
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Fakulty a obory podle zájmů</h2>
+            <p>Vyber si fakultu, která tě baví, a podívej se na doporučené kurzy a projekty.</p>
+            <p class="muted">Aktuálně otevřeno 6 fakult.</p>
+            <a class="link" href="#">Prohlédnout všechny obory</a>
+          </div>
+          <div class="feature-media" aria-hidden="true">
+            <div class="poster"></div>
+          </div>
+        </article>
+
+        <section class="panels">
+          <article class="panel">
+            <h3>Fakulta Sportu</h3>
+            <ul class="note-list">
+              <li>Týmové hry a strategie</li>
+              <li>Trénink a fair play</li>
+              <li>Herní taktika a spolupráce</li>
+            </ul>
+            <button class="btn-outline">Zobrazit kurzy</button>
+          </article>
+          <article class="panel">
+            <h3>Fakulta Umění</h3>
+            <ul class="note-list">
+              <li>Kresba, komiks a ilustrace</li>
+              <li>Animace a design</li>
+              <li>Výtvarné experimenty</li>
+            </ul>
+            <button class="btn-outline">Zobrazit kurzy</button>
+          </article>
+        </section>
+
+        <section class="panels">
+          <article class="panel">
+            <h3>Fakulta Věd</h3>
+            <ul class="note-list">
+              <li>Laboratoře a pokusy</li>
+              <li>Zvídavé projekty</li>
+              <li>Logika a badatelství</li>
+            </ul>
+            <button class="btn-outline">Zobrazit kurzy</button>
+          </article>
+          <article class="panel">
+            <h3>Fakulta Digitální tvorby</h3>
+            <ul class="note-list">
+              <li>Programování pro děti</li>
+              <li>Herní design</li>
+              <li>Digitální vyprávění</li>
+            </ul>
+            <button class="btn-outline">Zobrazit kurzy</button>
+          </article>
+        </section>
+
+        <section class="catalog">
+          <h3>Doporučené kurzy podle fakult</h3>
+          <div class="catalog-list">
+            <div class="catalog-item">
+              <strong>Fotbalová taktika II.</strong>
+              <span>Sport • Po 15:00</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Animované psaní</strong>
+              <span>Umění • Út 16:30</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Logika v pohybu</strong>
+              <span>Vědy • Čt 15:30</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Herní design</strong>
+              <span>Digitální • Pá 16:00</span>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="side-col">
+        <section class="mini-calendar">
+          <div class="day">
+            <b>06</b>
+            <span>pátek</span>
+            <i>Výběr oborů</i>
+          </div>
+          <div class="day">
+            <b>07</b>
+            <span>sobota</span>
+            <i>Workshop</i>
+          </div>
+          <div class="day">
+            <b>08</b>
+            <span>neděle</span>
+            <i>Mentoring</i>
+          </div>
+        </section>
+
+        <section class="birthdays">
+          <h4>Tip pro výběr</h4>
+          <ul>
+            <li>Začni tím, co tě nejvíc baví</li>
+            <li>Zkus si kurz na zkoušku</li>
+            <li>Kdykoli můžeš přejít jinam</li>
+          </ul>
+        </section>
+
+        <button class="hippo">Chci si vybrat fakultu</button>
+
+        <section class="activity">
+          <div class="activity-head">
+            <span>Novinky fakult</span>
+            <span>Čas</span>
+          </div>
+          <div class="activity-row">
+            <span>Umění: nové ateliéry</span>
+            <span>14:10</span>
+          </div>
+          <div class="activity-row">
+            <span>Vědy: laboratoře otevřeny</span>
+            <span>13:40</span>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <a href="#">Kampus</a>
+      <a href="#">Pro rodiče</a>
+      <a href="#">Studijní řád</a>
+    </footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studium – Alíkova univerzita</title>
+  <meta name="description" content="Studijní plán, postup a doporučení.">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="responzivni.css">
+</head>
+<body>
+  <div class="page" data-role="student" data-auth="signed-in">
+    <header class="hero">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>Alíkova Univerzita</h1>
+          <p>Vzdělávací odvětví webu Alík.cz</p>
+        </div>
+      </div>
+
+      <form class="search" action="#">
+        <label for="q">Najít v plánu</label>
+        <div class="search-row">
+          <input id="q" name="q" type="text" placeholder="např. úkoly, milníky">
+          <button type="submit" aria-label="Hledat">Hledat</button>
+        </div>
+        <div class="search-tags">
+          <span>cíle</span>
+          <span>milníky</span>
+          <span>projekty</span>
+        </div>
+      </form>
+
+      <div class="user-panel">
+        <div class="user-top">
+          <div class="avatar" aria-hidden="false"></div>
+          <div>
+            <strong>Unalík</strong>
+            <small>student</small>
+          </div>
+        </div>
+
+        <div class="user-actions">
+          <button class="btn-secondary">Studijní plán</button>
+          <button class="btn-primary" onclick="window.location.href='https://www.alik.cz/';">Na Alíka</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="signs">
+      <a class="sign s-red" href="rektorat.html">Rektorát</a>
+      <a class="sign s-blue" href="fakulty.html">Fakulty</a>
+      <a class="sign s-green" href="kurzy.html">Kurzy</a>
+      <a class="sign s-cyan" href="rozvrh.html">Rozvrh</a>
+      <a class="sign s-yellow" href="studium.html">Studium</a>
+      <a class="sign s-purple" href="vypisky.html">Výpisky z hodin</a>
+      <a class="sign s-orange" href="doucovani.html">Doučování</a>
+    </nav>
+
+    <main class="layout">
+      <section class="main-col">
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Studijní plán na míru</h2>
+            <p>Postupuj krok za krokem a sleduj svůj pokrok.</p>
+            <p class="muted">Tento měsíc: 3 milníky.</p>
+            <a class="link" href="#">Zobrazit plán</a>
+          </div>
+          <div class="feature-media" aria-hidden="true">
+            <div class="poster"></div>
+          </div>
+        </article>
+
+        <section class="panels">
+          <article class="panel">
+            <h3>Moje cíle</h3>
+            <ul class="note-list">
+              <li>Dokončit 2 kurzy</li>
+              <li>Odevzdat 3 úkoly</li>
+              <li>Připravit projekt</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Milníky</h3>
+            <ul class="note-list">
+              <li>Prezentace – 15. února</li>
+              <li>Projekt – 21. února</li>
+              <li>Hodnocení – 28. února</li>
+            </ul>
+          </article>
+        </section>
+      </section>
+
+      <aside class="side-col">
+        <section class="birthdays">
+          <h4>Tipy ke studiu</h4>
+          <ul>
+            <li>Uč se po kratších blocích</li>
+            <li>Piš si poznámky</li>
+            <li>Požádej o pomoc včas</li>
+          </ul>
+        </section>
+        <button class="hippo">Upravit plán</button>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <a href="#">Kampus</a>
+      <a href="#">Pro rodiče</a>
+      <a href="#">Studijní řád</a>
+      <a href="#">Partneři</a>
+          <a href="dozorovani.html">Dozorov?n?</a>
+</footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

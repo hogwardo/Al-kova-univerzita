@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rektorát – Alíkova univerzita</title>
+  <meta name="description" content="Rektorát: správa kurzů, mentoři, rozpočet a přehledy.">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="responzivni.css">
+</head>
+<body>
+  <div class="page" data-role="rektorat" data-auth="signed-in">
+    <header class="hero">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>Alíkova Univerzita</h1>
+          <p>Vzdělávací odvětví webu Alík.cz</p>
+        </div>
+      </div>
+
+      <form class="search" action="#">
+        <label for="q">Najít přednášku</label>
+        <div class="search-row">
+          <input id="q" name="q" type="text" placeholder="např. komiksový výtvarník">
+          <button type="submit" aria-label="Hledat">Hledat</button>
+        </div>
+        <div class="search-tags">
+          <span>katalog kurzů</span>
+          <span>rozvrh</span>
+          <span>knihovna</span>
+        </div>
+      </form>
+
+      <div class="user-panel">
+        <div class="user-top">
+          <div class="avatar" aria-hidden="false"></div>
+          <div>
+            <strong>Unalík</strong>
+            <small>student</small>
+          </div>
+        </div>
+
+        <div class="user-actions">
+          <button class="btn-secondary">Studijní plán</button>
+          <button class="btn-primary" onclick="window.location.href='https://www.alik.cz/';">Na Alíka</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="signs">
+      <a class="sign s-red" href="rektorat.html">Rektorát</a>
+      <a class="sign s-blue" href="fakulty.html">Fakulty</a>
+      <a class="sign s-green" href="kurzy.html">Kurzy</a>
+      <a class="sign s-cyan" href="rozvrh.html">Rozvrh</a>
+      <a class="sign s-yellow" href="studium.html">Studium</a>
+      <a class="sign s-purple" href="vypisky.html">Výpisky z hodin</a>
+      <a class="sign s-orange" href="doucovani.html">Doučování</a>
+    </nav>
+
+    <nav class="signs signs-rektorat">
+      <a class="sign s-red" href="#">Správa kurzů</a>
+      <a class="sign s-blue" href="#">Mentorští lektoři</a>
+      <a class="sign s-green" href="#">Žádosti</a>
+      <a class="sign s-cyan" href="#">Rozpočet</a>
+      <a class="sign s-yellow" href="#">Statistiky</a>
+      <a class="sign s-purple" href="#">Směrnice</a>
+      <a class="sign s-orange" href="#">Zprávy</a>
+    </nav>
+
+    <main class="layout">
+      <section class="main-col">
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Aktuální přehled rektorátu</h2>
+            <p>Všechny klíčové úkoly na jednom místě. Rychlé schválení, bezpečný provoz a jasné termíny.</p>
+            <p class="muted">Nejbližší porada: Pondělí 10:00.</p>
+            <a class="link" href="#">Přejít na úkoly nemůžeš, nejsi v rektorátu.</a>
+          </div>
+          <div class="feature-media" aria-hidden="true">
+            <div class="poster"></div>
+          </div>
+        </article>
+
+        <section class="panels">
+          <article class="panel">
+            <h3>Nahlížecí nástroje</h3>
+            <ul class="note-list">
+              <li>Přehled kurzů a kapacit</li>
+              <li>Přehled mentorů</li>
+              <li>Nahlížení do harmonogramu semestru</li>
+            </ul>
+            <button class="btn-outline">Otevřít náhlížecí nástroje nemůžeš, stránka není hotová.</button>
+          </article>
+          <article class="panel">
+            <h3>Oznámení</h3>
+            <ul class="note-list">
+              <li>Uzávěrka semestrálních plánů do pátku</li>
+              <li>Nové bezpečnostní pokyny pro laboratoře</li>
+              <li>Aktualizace pravidel klubovny</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="stats">
+          <div class="stat">
+            <strong>XYZ</strong>
+            <span>otevřených kurzů</span>
+          </div>
+          <div class="stat">
+            <strong>XYZ</strong>
+            <span>aktivních mentorů</span>
+          </div>
+          <div class="stat">
+            <strong>XYZ</strong>
+            <span>výzkumné laby</span>
+          </div>
+          <div class="stat">
+            <strong>XYZ</strong>
+            <span>studentů v kampusu</span>
+          </div>
+        </section>
+
+
+      <aside class="side-col">
+        <section class="mini-calendar">
+          <div class="day">
+            <b>06</b>
+            <span>pátek</span>
+            <i>Uzávěrky</i>
+          </div>
+          <div class="day">
+            <b>07</b>
+            <span>sobota</span>
+            <i>Revize</i>
+          </div>
+          <div class="day">
+            <b>08</b>
+            <span>neděle</span>
+            <i>Kontroly</i>
+          </div>
+        </section>
+
+        <section class="birthdays">
+          <h4>Rektorské oznámení</h4>
+          <ul>
+            <li>Uzávěrka semestrálních plánů</li>
+            <li>Potvrzení rozpočtu pro kluby</li>
+            <li>Nové bezpečnostní pokyny</li>
+          </ul>
+        </section>
+
+
+        <section class="testimonial">
+          <blockquote>
+            „Díky přehledným datům máme pod kontrolou kvalitu i kapacity kurzů.“
+          </blockquote>
+          <span>— Rektorát</span>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <a href="#">Kampus</a>
+      <a href="#">Pro rodiče</a>
+      <a href="#">Studijní řád</a>
+    </footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

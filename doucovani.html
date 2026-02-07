@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doučování – Alíkova univerzita</title>
+  <meta name="description" content="Polož dotaz a mentor ti odpoví.">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="responzivni.css">
+</head>
+<body>
+  <div class="page" data-role="student" data-auth="signed-in">
+    <header class="hero">
+      <div class="brand">
+        <div class="brand-text">
+          <h1>Alíkova Univerzita</h1>
+          <p>Vzdělávací odvětví webu Alík.cz</p>
+        </div>
+      </div>
+
+      <form class="search" action="#">
+        <label for="q">Najít dotaz</label>
+        <div class="search-row">
+          <input id="q" name="q" type="text" placeholder="např. matematika, kreslení">
+          <button type="submit" aria-label="Hledat">Hledat</button>
+        </div>
+        <div class="search-tags">
+          <span>nevyřešené</span>
+          <span>nejlepší odpovědi</span>
+          <span>nové</span>
+        </div>
+      </form>
+
+      <div class="user-panel">
+        <div class="user-top">
+          <div class="avatar" aria-hidden="false"></div>
+          <div>
+            <strong>Unalík</strong>
+            <small>student</small>
+          </div>
+        </div>
+
+        <div class="user-actions">
+          <button class="btn-secondary">Studijní plán</button>
+          <button class="btn-primary" onclick="window.location.href='https://www.alik.cz/';">Na Alíka</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="signs">
+      <a class="sign s-red" href="rektorat.html">Rektorát</a>
+      <a class="sign s-blue" href="fakulty.html">Fakulty</a>
+      <a class="sign s-green" href="kurzy.html">Kurzy</a>
+      <a class="sign s-cyan" href="rozvrh.html">Rozvrh</a>
+      <a class="sign s-yellow" href="studium.html">Studium</a>
+      <a class="sign s-purple" href="vypisky.html">Výpisky z hodin</a>
+      <a class="sign s-orange" href="doucovani.html">Doučování</a>
+    </nav>
+
+    <main class="layout">
+      <section class="main-col">
+        <article class="feature">
+          <div class="feature-text">
+            <h2>Polož dotaz a mentor ti odpoví</h2>
+            <p>Stačí napsat otázku, přidat téma a počkat na odpověď.</p>
+            <p class="muted">Průměrná doba odpovědi: 3 hodiny.</p>
+            <a class="link" href="#poloz-dotaz">Položit dotaz</a>
+          </div>
+          <div class="feature-media" aria-hidden="true">
+            <div class="poster"></div>
+          </div>
+        </article>
+
+        <section class="panels">
+          <article class="panel">
+            <h3>Jak to funguje</h3>
+            <ul class="note-list">
+              <li>Napiš krátký a jasný dotaz</li>
+              <li>Vyber téma, aby mentor našel cestu</li>
+              <li>Dostaneš upozornění, až přijde odpověď</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Doporučená témata</h3>
+            <div class="pill-grid">
+              <span>Matematika</span>
+              <span>Český jazyk</span>
+              <span>Vědy</span>
+              <span>Umění</span>
+              <span>Programování</span>
+              <span>Herní design</span>
+            </div>
+            <p class="muted">Nemůžeš se rozhodnout? Zvol “Obecné”.</p>
+          </article>
+        </section>
+
+        <section id="poloz-dotaz" class="panel">
+          <h3>Polož dotaz</h3>
+          <form class="question-form">
+            <label for="tema">Téma</label>
+            <select id="tema" name="tema">
+              <option>Matematika</option>
+              <option>Český jazyk</option>
+              <option>Vědy</option>
+              <option>Umění</option>
+              <option>Programování</option>
+              <option>Obecné</option>
+            </select>
+
+            <label for="dotaz">Dotaz</label>
+            <textarea id="dotaz" name="dotaz" placeholder="Napiš svůj dotaz..."></textarea>
+
+            <label for="detail">Kontext (volitelné)</label>
+            <input id="detail" name="detail" type="text" placeholder="Kde ses zasekl/a?">
+
+            <button class="btn-primary" type="submit">Odeslat dotaz</button>
+            <small>Odpovíme co nejdříve. Pokud je dotaz složitější, může to trvat déle.</small>
+          </form>
+        </section>
+
+        <section class="catalog">
+          <h3>Poslední odpovědi</h3>
+          <div class="catalog-list">
+            <div class="catalog-item">
+              <strong>Jak vypočítám obsah trojúhelníku?</strong>
+              <span>mentor Kája • před 2 h</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Jak napsat krátký příběh s pointou?</strong>
+              <span>mentor Eva • včera</span>
+            </div>
+            <div class="catalog-item">
+              <strong>Co znamená “if” v programování?</strong>
+              <span>mentor Tom • včera</span>
+            </div>
+          </div>
+          <p class="muted">Klikni na dotaz pro celé vysvětlení a postup.</p>
+        </section>
+      </section>
+
+      <aside class="side-col">
+        <section class="birthdays">
+          <h4>Stav dotazu</h4>
+          <ul>
+            <li>Poslední dotaz: čeká na odpověď</li>
+            <li>Odpovědi dnes: 5</li>
+            <li>Dostupní mentoři: 12</li>
+          </ul>
+        </section>
+
+        <button class="hippo" onclick="document.getElementById('poloz-dotaz').scrollIntoView({behavior:'smooth'});">Položit dotaz</button>
+
+        <section class="activity">
+          <div class="activity-head">
+            <span>Nejčastější dotazy</span>
+            <span>Tip</span>
+          </div>
+          <div class="activity-row">
+            <span>Jak se učit slovíčka?</span>
+            <span>Rada</span>
+          </div>
+          <div class="activity-row">
+            <span>Jak začít s programováním?</span>
+            <span>Rada</span>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <a href="#">Kampus</a>
+      <a href="#">Pro rodiče</a>
+      <a href="#">Studijní řád</a>
+      <a href="#">Partneři</a>
+</footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
